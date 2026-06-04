@@ -11,7 +11,7 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`${inter.className} antialiased bg-gray-50`}
-        style={{ backgroundColor: "black" }}
+        // style={{ backgroundColor: "black" }}
       >
         {children}
       </body>
